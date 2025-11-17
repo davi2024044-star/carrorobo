@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Em Caso de Dúvidas | Guia Veterano</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #00a8cc;
+            --dark: #1a1a2e;
+            --accent: #e94560;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 40px 20px;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 50px 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, var(--primary), #00d4ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+        }
+
+        .step-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--primary);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            margin: 0 auto 40px;
+            width: fit-content;
+        }
+
+        .content {
+            text-align: center;
+            font-size: 1.3rem;
+            margin: 40px 0;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            margin: 50px 0;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .final-message {
+            background: rgba(0, 204, 153, 0.15);
+            border-left: 5px solid #00cc99;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 50px 0;
+            font-size: 1.3rem;
+            text-align: center;
+        }
+
+        .final-message i {
+            color: #00cc99;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: center;
+            margin-top: 60px;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            padding: 16px 40px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-btn:hover {
+            background: #00d4ff;
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0, 168, 204, 0.4);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 100px;
+            color: #888;
+            font-size: 1rem;
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.4rem; }
+            .nav-btn { padding: 14px 30px; font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Em Caso de Dúvidas...</h1>
+            <div class="step-badge">
+                <i class="fas fa-question-circle"></i> Suporte Final
+            </div>
+        </header>
+
+        <div class="content">
+            <p>Se ainda ficou alguma dúvida sobre montagem, sensores, motores ou programação...</p>
+            <p>Esse vídeo <strong>completo e super bem explicado</strong> vai tirar todas as suas dúvidas de uma vez!</p>
+        </div>
+
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/xH4Z9icRSbw" title="Tutorial completo carrinho seguidor de linha" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+
+        <div class="final-message">
+            <i class="fas fa-check-circle"></i><br><br>
+            <strong>Parabéns!</strong><br>
+            Você acabou de concluir o Guia Veterano. Agora é só ligar o carrinho e ver ele voando na pista!
+        </div>
+
+        <div class="navigation">
+            <a href="index.html" class="nav-btn">
+                <i class="fas fa-home"></i> Voltar ao Início
+            </a>
+            <a href="3.html" class="nav-btn">
+                <i class="fas fa-arrow-left"></i> Voltar: Montagem
+            </a>
+        </div>
+      <img src="./IMG_0769.jpeg" alt="Carrinho de robótica pronto" style="width:100%; max-width:800px; margin:40px auto; display:block; border-radius:15px; box-shadow:0 15px 35px rgba(0,0,0,0.5);">
+        <footer>
+            Guia Veterano • 2025 • Feito para a galera da robótica brasileira!<br>
+            Qualquer dúvida extra, pode mandar no Whats ou no grupo da turma 😉
+        </footer>
+    </div>
+</body>
+</html>

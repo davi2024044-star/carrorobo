@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terceiro Passo - Montagem do Chassi | Guia Veterano</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #00a8cc;
+            --dark: #1a1a2e;
+            --accent: #e94560;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 40px 20px;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 50px 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, var(--primary), #00d4ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+        }
+
+        .step-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--primary);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            margin: 0 auto 40px;
+            width: fit-content;
+        }
+
+        .content {
+            font-size: 1.2rem;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid var(--primary);
+            margin: 30px 0;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            margin: 40px 0;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .tip {
+            background: rgba(0, 204, 153, 0.15);
+            border-left: 5px solid #00cc99;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+            font-weight: 500;
+        }
+
+        .tip i { color: #00cc99; margin-right: 10px; }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .nav-btn {
+            padding: 14px 30px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-btn:hover {
+            background: #00d4ff;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 168, 204, 0.3);
+        }
+
+        .nav-btn.back {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .nav-btn.back:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 80px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.4rem; }
+            .navigation { flex-direction: column; align-items: center; }
+            .nav-btn { width: 80%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Terceiro Passo: Hora de Parafusar</h1>
+            <div class="step-badge">
+                <i class="fas fa-screwdriver-wrench"></i> Passo 3 de 4
+            </div>
+        </header>
+
+        <div class="content">
+            <p>A montagem mecânica é a parte mais divertida! Na maioria dos kits de carrinho seguidor de linha, o chassi já vem com todos os parafusos, porcas, espaçadores e suportes necessários.</p>
+            
+            <p><strong>Passo a passo básico:</strong></p>
+            <ol style="margin: 20px 0; padding-left: 40px;">
+                <li>Fixe os dois motores no chassi (geralmente com 4 parafusos cada)</li>
+                <li>Instale as rodas nos eixos dos motores</li>
+                <li>Parafuse a rodinha livre (caster wheel) na frente ou atrás</li>
+                <li>Fixe a placa do Arduino no chassi (com espaçadores)</li>
+                <li>Encaixe o Motor Shield por cima do Arduino</li>
+                <li>Posicione os sensores infravermelhos na parte frontal (bem baixinhos, quase encostando no chão)</li>
+            </ol>
+        </div>
+
+        <div class="tip">
+            <i class="fas fa-lightbulb"></i>
+            <strong>Dica:</strong> Deixe os sensores a cerca de <strong>5–10 mm do chão</strong>. Se ficarem muito altos ou muito baixos, o carrinho não vai ler a linha direito!
+        </div>
+
+        <p style="text-align: center; font-size: 1.3rem; margin: 40px 0 20px;">
+            Assista ao vídeo completo de montagem (muito bem explicado):
+        </p>
+
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/2gVH4_zPxLI" title="Montagem do carrinho seguidor de linha" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+
+        <div class="navigation">
+            <a href="index.html" class="nav-btn back">
+                <i class="fas fa-home"></i> Voltar ao Início
+            </a>
+            <a href="2.html" class="nav-btn back">
+                <i class="fas fa-arrow-left"></i> Voltar: Motores
+            </a>
+            <a href="4.html" class="nav-btn">
+                Próximo: Em caso de dúvidas... <i class="fas fa-question-circle"></i>
+            </a>
+        </div>
+
+        <footer>
+            Guia Veterano • Feito para quem tá começando na robótica 
+        </footer>
+    </div>
+</body>
+</html>
